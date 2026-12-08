@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Notifications</h1><p class="muted">Your latest TripShare activity.</p><section class="card">{% for n in rows %}<div class="activity-row"><span>{{ n.message }}</span><small>{{ n.created_at.strftime('%d %b %Y, %I:%M %p') }}</small></div>{% else %}<div class="empty">No notifications yet.</div>{% endfor %}</section>{% endblock %}

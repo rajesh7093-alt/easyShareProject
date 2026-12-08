@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}<section class="auth card"><div class="eyebrow">TRIPSHARE ACCOUNT</div><h1>{{ 'Create your account' if mode=='register' else 'Welcome back' }}</h1>
+<form method="post" class="stack">{{ form.hidden_tag() }}{% if mode=='register' %}<label>{{ form.name.label }}{{ form.name(class="field",placeholder="Your name") }}</label>{% endif %}
+<label>{{ form.email.label }}{{ form.email(class="field",placeholder="you@example.com") }}</label><label>{{ form.password.label }}{{ form.password(class="field",placeholder="At least 8 characters") }}</label>
+{% if mode=='register' %}<label>{{ form.confirm.label }}{{ form.confirm(class="field",placeholder="Repeat password") }}</label>{% endif %}
+{{ form.submit(class="btn full") }}</form><p class="muted">{% if mode=='register' %}Already registered? <a href="{{ url_for('login') }}">Sign in</a>{% else %}New here? <a href="{{ url_for('register') }}">Create an account</a>{% endif %}</p></section>{% endblock %}

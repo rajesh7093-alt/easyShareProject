@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block title %}TripShare · Shared memories{% endblock %}{% block content %}
+<section class="hero">
+  <div class="eyebrow">YOUR GROUP'S PRIVATE SHARED CAMERA</div>
+  <h1>One event.<br><span>Everyone's memories.</span></h1>
+  <p>Trips, college days, weddings and celebrations — bring everyone's photos and videos together in one private shared space.</p>
+  <div class="actions"><a class="btn" href="{{ url_for('register') }}">Create your space&nbsp; →</a><a class="btn outline" href="{{ url_for('login') }}">Sign in</a></div>
+  <div class="muted">✦ Private by default &nbsp; · &nbsp; Owner-approved access &nbsp; · &nbsp; Original uploads</div>
+</section>
+<section class="features">
+  <article><b>▱</b><h3>A space for every moment</h3><p>Create separate private galleries for every trip, event or celebration.</p></article>
+  <article><b>◎</b><h3>Capture from anywhere</h3><p>Use your phone camera or upload photos and videos already in your gallery.</p></article>
+  <article><b>↗</b><h3>Memories, together</h3><p>Invite your group, approve members and collect every perspective in one place.</p></article>
+</section>
+{% endblock %}
